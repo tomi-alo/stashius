@@ -22,4 +22,4 @@ Read `docs/PLAN.md` before design or planning work.
 - Secrets live in `.env`, which is never committed.
 
 ## Commands
-None yet. Add the run and test commands with the first code.
+- Stage 0 tests (from `stage0/`): `python -m unittest`
