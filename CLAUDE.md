@@ -14,6 +14,7 @@ Read `docs/PLAN.md` before design or planning work.
 - `core/`: the saved-item shape and all database access. Only `core/` touches the database.
 
 ## Rules
+- X (Twitter) is the next source after Instagram. Not built yet, but design for it: only `intake/` knows where a post came from, and every item records its `source`.
 - Every database read and write filters by `user_id`, with a test that user A can't see user B's items.
 - Verify `X-Hub-Signature-256` on Meta webhooks, and dedupe on message ID (Meta retries).
 - The MCP token goes in a header, never in the URL.

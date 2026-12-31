@@ -31,6 +31,7 @@
 ## Stage 4: charge, then Stage 5: more apps
 - Stripe (a guardian owns the account if you're under 18). **Gate:** 5 paying in the first month.
 - Then X, pasted links, uploads.
+- **X is the next app, so design for it from the start** (Tomi): each source gets its own intake, and the worker, database and MCP server work for any source. How posts get in from X is not researched yet.
 
 ## The pieces
 ```
