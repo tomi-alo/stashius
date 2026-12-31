@@ -20,6 +20,7 @@ Read `docs/PLAN.md` before design or planning work.
 - The MCP token goes in a header, never in the URL.
 - Delete downloaded videos after the teardown.
 - Secrets live in `.env`, which is never committed.
+- New Meta apps use Unified Login. A sample webhook was signed with the app secret; a real DM is untested.
 
 ## Commands
 - Stage 0 tests (from `stage0/`): `python -m unittest`
